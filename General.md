@@ -1,52 +1,28 @@
-# Alloy Demo Site
-
-_Updated to update 184 as of 20 October 2017_
-
-_Updated to update 151 as of 20 February 2017_
-
-_The site now uses a SQL Server LocalDB version 2016 database. However, the 2012 (v11.0) database is still available in the App\_Data folder with the name &#39;EPiServerD\_aefc3fcd&#39; and can be used by following these steps:_
-
-1. 1)_Alter connectionStrings section in web.config so that it points to the v11.0 database:_
-
-&lt;add name=&quot;EPiServerDB&quot; connectionString=&quot;Data Source=(LocalDb)\MSSqlLocalDB;AttachDbFilename=|DataDirectory|EPiServerDB\_aefc3fcd.mdf;Initial Catalog=alloydemokit;Connection Timeout=60;Integrated Security=True;MultipleActiveResultSets=True&quot; providerName=&quot;System.Data.SqlClient&quot; /&gt;
-
-1. 2)_Change version in entityFramework section to v11.0_
-2. 3)_Update the database to the latest schema  by using the Update-EpiDatabase function after updating to the latest Episerver packages. See the &#39;Updating configuration and database schemas&#39; section on the page_ [https://world.episerver.com/documentation/Items/Installation-Instructions/Installing-Episerver-updates/](https://world.episerver.com/documentation/Items/Installation-Instructions/Installing-Episerver-updates/) _for more information_
-
-_Updated to latest version 10.2 available as of 5 December, 2016_
-
-_This is now targeting .NET Framework 4.6.1 and using MVC 5_
-
-## Disclaimer
-
-- Completely unsupported. However, a great starting point. If anything is unclear Google is your best friend.
-
-
 ## Configs
 
 - Personalized Dashboards and workspace in the editorial interface for all users
 - Various visitor groups
-  - **oo** Both &quot;Interested in Alloy Track&quot; and &quot;Interested in Newsletter&quot; have personalized content on home page and are category based so viewing the right content 1-2 times will show personalization in effect with ease.
-  - **oo** Others as well
+  - Both &quot;Interested in Alloy Track&quot; and &quot;Interested in Newsletter&quot; have personalized content on home page and are category based so viewing the right content 1-2 times will show personalization in effect with ease.
+  - Others as well
 - Limited pages available below &quot;News Page&quot; type
-  - **oo** Try creating a page under &quot;Press releases&quot;
+  - Try creating a page under &quot;Press releases&quot;
 - Several additional languages and fallbacks for each non-English
 - SITE TEMPLATES area with second skeleton site and various configs to make your life better
-  - **oo** Great for personalized customer demos
+  - Great for personalized customer demos
 - Workflows
-  - **oo** Setting a page as &quot;Ready to Publish&quot; under Press Releases will kick off a workflow for approval by Administrators or ContentEditors (e.g. epiadmin)
-  - **oo** Additional workflow configs also enabled for pages under Products
-  - **oo** Note, may not work for Azure Websites
+  - Setting a page as &quot;Ready to Publish&quot; under Press Releases will kick off a workflow for approval by Administrators or ContentEditors (e.g. epiadmin)
+  - Additional workflow configs also enabled for pages under Products
+  - Note, may not work for Azure Websites
 - Content collaboration conversations between epiadmin and nancy if you select About Us~News and Events~Press Releases
 - Simple Alloy Track Mobile Campaign in Projects
 - Additional forms
 - Additional categories that are applied to various pages
 - Office Locations page with fake Google Map (99.9999% of people will never ask)
-  - **oo** Note, there are blocks available if you want the real item
-  - **oo** Using the new Location page type
-  - **oo** Now includes a block for your nearest office location
-  - **oo** Uses the Google Maps editor for selecting the location
-  - **oo** [image]
+  - Note, there are blocks available if you want the real item
+  - Using the new Location page type
+  - Now includes a block for your nearest office location
+  - Uses the Google Maps editor for selecting the location
+  - [image]
 - Many other general content changes and improvements
 - Referral from Twitter Visitor Group
 - Twitter feed block shown on home page for visitors referred from Twitter
@@ -55,16 +31,10 @@ _This is now targeting .NET Framework 4.6.1 and using MVC 5_
 - Disabled Indexing scheduled job to disable all pages being indexed
 - Employee location, expertise and search page types
 - Change to the second sites URL in administration interface.
-  - **oo** See Basic Setup instructions below.
+  - See Basic Setup instructions below.
 - All pages now contain both a _Scripts_ and _Styles_ tab that you can place your own inline or file linked scripts and css.  These will render in addition to existing site styles so you can override
 - There is a new Weather block that uses the references Weather Service project to retrieve live weather data. You will need to supply a city and country name for the service to retrieve that location. Currently it is using openweathermap service.
 - Many more!
-
-## New Icons!
-
-Thanks to Mark Everard and the team at Marie Curie for coming up with an icon set that they have open sourced.  If you wind up using these in a live project maybe you may want to donate back to them.
-
-[http://www.markeverard.com/2014/11/17/content-icons-for-episerver/](http://www.markeverard.com/2014/11/17/content-icons-for-episerver/)
 
 ## Basic Setup
 
