@@ -1,53 +1,16 @@
-## Configs
-
-- Personalized Dashboards and workspace in the editorial interface for all users
-- Various visitor groups
-  - Both &quot;Interested in Alloy Track&quot; and &quot;Interested in Newsletter&quot; have personalized content on home page and are category based so viewing the right content 1-2 times will show personalization in effect with ease.
-  - Others as well
-- Limited pages available below &quot;News Page&quot; type
-  - Try creating a page under &quot;Press releases&quot;
-- Several additional languages and fallbacks for each non-English
-- SITE TEMPLATES area with second skeleton site and various configs to make your life better
-  - Great for personalized customer demos
-- Workflows
-  - Setting a page as &quot;Ready to Publish&quot; under Press Releases will kick off a workflow for approval by Administrators or ContentEditors (e.g. epiadmin)
-  - Additional workflow configs also enabled for pages under Products
-  - Note, may not work for Azure Websites
-- Content collaboration conversations between epiadmin and nancy if you select About Us~News and Events~Press Releases
-- Simple Alloy Track Mobile Campaign in Projects
-- Additional forms
-- Additional categories that are applied to various pages
-- Office Locations page with fake Google Map (99.9999% of people will never ask)
-  - Note, there are blocks available if you want the real item
-  - Using the new Location page type
-  - Now includes a block for your nearest office location
-  - Uses the Google Maps editor for selecting the location
-  - [image]
-- Many other general content changes and improvements
-- Referral from Twitter Visitor Group
-- Twitter feed block shown on home page for visitors referred from Twitter
-- PowerSlice moved to left hand side of page for all users
-- Geta SEO Sitemaps and Possible Robots.txt CMS Admin configurations
-- Disabled Indexing scheduled job to disable all pages being indexed
-- Employee location, expertise and search page types
-- Change to the second sites URL in administration interface.
-  - See Basic Setup instructions below.
-- All pages now contain both a _Scripts_ and _Styles_ tab that you can place your own inline or file linked scripts and css.  These will render in addition to existing site styles so you can override
-- There is a new Weather block that uses the references Weather Service project to retrieve live weather data. You will need to supply a city and country name for the service to retrieve that location. Currently it is using openweathermap service.
-- Many more!
 
 ## Basic Setup
 
 - Set up all System Requirements
-  - **oo** [http://world.episerver.com/documentation/Items/System-Requirements/System-Requirements---EPiServer/](http://world.episerver.com/documentation/Items/System-Requirements/System-Requirements---EPiServer/)
+  - [http://world.episerver.com/documentation/Items/System-Requirements/System-Requirements---EPiServer/](http://world.episerver.com/documentation/Items/System-Requirements/System-Requirements---EPiServer/)
 - Set up your own Find index and update web.config accordingly  (Alloy Demo Kit won&#39;t run unless this is in place)
-  - **oo** [http://find.episerver.com/](http://find.episerver.com/)
+  - [http://find.episerver.com/](http://find.episerver.com/)
 - Obtain and add a new license to the root directory
-  - **oo** [http://license.episerver.com](http://license.episerver.com)
+  - [http://license.episerver.com](http://license.episerver.com)
 
 - If you want to IIS for the web server follow the steps below. Otherwise if using VS skip ahead to the next major bullet
-  - **oo** Change the root folder access security settings to allow IUSR and IIS\_IUSRS access
-  - **oo** Create a new site in IIS and point it at the root folder location
+  - Change the root folder access security settings to allow IUSR and IIS\_IUSRS access
+  - Create a new site in IIS and point it at the root folder location
     - Set up a site binding and related URL
       - Ensure you have a site binding entry that catches all other incoming traffic to that domain
 
@@ -57,7 +20,7 @@
   -
     - Add a similar entry to your hosts file if you want to fake the DNS
       - [http://www.howtogeek.com/howto/27350/beginner-geek-how-to-edit-your-hosts-file/](http://www.howtogeek.com/howto/27350/beginner-geek-how-to-edit-your-hosts-file/)
-  - **oo** Update setting in the administration interface under Config~Manage Websites. Update both sites!
+  - Update setting in the administration interface under Config~Manage Websites. Update both sites!
     - For example,
       - alloy.com
       - microsite.alloy.com
@@ -65,12 +28,12 @@
 [image]
 
 -
-  - **oo** Navigate to the Application Pools in IIS, select the app pool you just created, and change &quot;Load User Profile&quot; to true
+  - Navigate to the Application Pools in IIS, select the app pool you just created, and change 'Load User Profile' to true
 
 [image]
 
 -
-  - **oo** Additional info and options for why/how:
+  - Additional info and options for why/how:
     - [http://blogs.msdn.com/b/sqlexpress/archive/2011/12/09/using-localdb-with-full-iis-part-1-user-profile.aspx](http://blogs.msdn.com/b/sqlexpress/archive/2011/12/09/using-localdb-with-full-iis-part-1-user-profile.aspx)
 - Configure Google Analytics account
 - Configure Social Reach account(s)
@@ -79,26 +42,26 @@
     - If you want the LanguageManager to work you need to set up your own related Microsoft Translotor account. See [http://world.episerver.com/add-ons/episerver-languages/configuring-auto-translation/](http://world.episerver.com/add-ons/episerver-languages/configuring-auto-translation/)for more information
 
 -
-  - **oo**** To make the second site available in IIS Express so that when you select the URL it loads as expected:**
+  -  To make the second site available in IIS Express so that when you select the URL it loads as expected:**
     - Open %USERPROFILE%\Documents\IISExpress\config\applicationhost.config in a text editor. Find the entry similar to the following:
 
-            &lt;site name=&quot;EPiServerSite2&quot; id=&quot;14&quot;&gt;
+            <site name='EPiServerSite2' id='14'>
 
-                &lt;application path=&quot;/&quot; applicationPool=&quot;Clr4IntegratedAppPool&quot;&gt;
+                <application path='/' applicationPool='Clr4IntegratedAppPool'>
 
-&lt;virtualDirectory path=&quot;/&quot; physicalPath=&quot;C:\EPiServer\AlloyDemoKit\src\AlloyDemoKit&quot; /&gt;
+<virtualDirectory path='/' physicalPath='C:\EPiServer\AlloyDemoKit\src\AlloyDemoKit' />
 
-                &lt;/application&gt;
+                </application>
 
-                &lt;bindings&gt;
+                <bindings>
 
-                    &lt;binding protocol=&quot;http&quot; bindingInformation=&quot;\*:51481:localhost&quot; /&gt;
+                    <binding protocol='http' bindingInformation='\*:51481:localhost' />
 
-                    &lt;binding protocol=&quot;http&quot; bindingInformation=&quot;\*:51482:localhost&quot; /&gt;
+                    <binding protocol='http' bindingInformation='\*:51482:localhost' />
 
-                &lt;/bindings&gt;
+                </bindings>
 
-            &lt;/site&gt;
+            </site>
 
 -
   -
@@ -107,15 +70,15 @@
 ## Logins
 
 - Admin user
-  - **oo** U: epiadmin
-  - **oo** P: 3p!Pass
+  - U: epiadmin
+  - P: 3p!Pass
 - News editor
-  - **oo** U: nancy
-  - **oo** P: 3p!Pass
-  - **oo** Notes: Limited access to News and Events area of site and Blocks/Media area, various top navigation menus removed, no ability to publish.
+  - U: nancy
+  - P: 3p!Pass
+  - Notes: Limited access to News and Events area of site and Blocks/Media area, various top navigation menus removed, no ability to publish.
 - Product editor
-  - **oo** U: peter
-  - **oo** P: 3p!Pass
-  - **oo** Notes: Limited access to Product areas of site and Blocks/Media area, various top navigation menus removed, no ability to publish.
+  - U: peter
+  - P: 3p!Pass
+  - Notes: Limited access to Product areas of site and Blocks/Media area, various top navigation menus removed, no ability to publish.
 
 **Enjoy!!!**
