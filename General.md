@@ -45,40 +45,19 @@
   -  To make the second site available in IIS Express so that when you select the URL it loads as expected:**
     - Open %USERPROFILE%\Documents\IISExpress\config\applicationhost.config in a text editor. Find the entry similar to the following:
 
-            <site name='EPiServerSite2' id='14'>
-
+            `<site name='EPiServerSite2' id='14'>
                 <application path='/' applicationPool='Clr4IntegratedAppPool'>
-
-<virtualDirectory path='/' physicalPath='C:\EPiServer\AlloyDemoKit\src\AlloyDemoKit' />
-
+                <virtualDirectory path='/' physicalPath='C:\EPiServer\AlloyDemoKit\src\AlloyDemoKit' />
                 </application>
-
                 <bindings>
-
                     <binding protocol='http' bindingInformation='\*:51481:localhost' />
-
                     <binding protocol='http' bindingInformation='\*:51482:localhost' />
-
                 </bindings>
-
-            </site>
+            </site>`
 
 -
   -
     - And add the second binding highlighted above to enable more hosts for the same IIS Express site.
 
-## Logins
-
-- Admin user
-  - U: epiadmin
-  - P: 3p!Pass
-- News editor
-  - U: nancy
-  - P: 3p!Pass
-  - Notes: Limited access to News and Events area of site and Blocks/Media area, various top navigation menus removed, no ability to publish.
-- Product editor
-  - U: peter
-  - P: 3p!Pass
-  - Notes: Limited access to Product areas of site and Blocks/Media area, various top navigation menus removed, no ability to publish.
 
 **Enjoy!!!**
