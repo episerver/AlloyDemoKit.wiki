@@ -1,0 +1,35 @@
+- Personalized Dashboards and workspace in the editorial interface for all users
+- Various visitor groups
+  - Both 'Interested in Alloy Track' and 'Interested in Newsletter' have personalized content on home page and are category based so viewing the right content 1-2 times will show personalization in effect with ease.
+  - Others as well
+- Limited pages available below 'News Page' type
+  - Try creating a page under 'Press releases'
+- Several additional languages and fallbacks for each non-English
+- SITE TEMPLATES area with second skeleton site and various configs to make your life better
+  - Great for personalized customer demos
+- Workflows
+  - Setting a page as 'Ready to Publish' under Press Releases will kick off a workflow for approval by Administrators or ContentEditors (e.g. epiadmin)
+  - Additional workflow configs also enabled for pages under Products
+  - Note, may not work for Azure Websites
+- Content collaboration conversations between epiadmin and nancy if you select About Us/News and Events/Press Releases
+- Simple Alloy Track Mobile Campaign in Projects
+- Additional forms
+- Additional categories that are applied to various pages
+- Office Locations page with fake Google Map (99.9999% of people will never ask)
+  - Note, there are blocks available if you want the real item
+  - Using the new Location page type
+  - Now includes a block for your nearest office location
+  - Uses the Google Maps editor for selecting the location
+  - [image]
+- Many other general content changes and improvements
+- Referral from Twitter Visitor Group
+- Twitter feed block shown on home page for visitors referred from Twitter
+- PowerSlice moved to left hand side of page for all users
+- Geta SEO Sitemaps and Possible Robots.txt CMS Admin configurations
+- Disabled Indexing scheduled job to disable all pages being indexed
+- Employee location, expertise and search page types
+- Change to the second sites URL in administration interface.
+  - See Basic Setup instructions below.
+- All pages now contain both a _Scripts_ and _Styles_ tab that you can place your own inline or file linked scripts and css.  These will render in addition to existing site styles so you can override
+- There is a new Weather block that uses the references Weather Service project to retrieve live weather data. You will need to supply a city and country name for the service to retrieve that location. Currently it is using openweathermap service.
+- Many more!
